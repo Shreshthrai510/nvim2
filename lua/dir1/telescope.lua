@@ -77,3 +77,4 @@ local function names(opts)
 end
 vim.keymap.set('n', '<leader>cc', colors)
 vim.keymap.set('n', '<leader>cr', names)
+
